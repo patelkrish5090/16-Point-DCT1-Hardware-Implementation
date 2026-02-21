@@ -1,8 +1,4 @@
-# RTL Rumble: Implementation of 16-point DCT
-
-**Krish Patel (2023A3PS0226G)**  
-**Keshav Joshi (2023AAPS0592G)**  
-**TEAM OVERCOOK3D**
+Implementation of 16-point DCT
 
 ---
 
